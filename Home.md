@@ -1,3 +1,5 @@
+# Storage Delight
+
 Here you will find all the information about Storage Delight, including how to install this mod, crafting recipes, detailed furniture descriptions, and some interesting facts.
 
 ***
