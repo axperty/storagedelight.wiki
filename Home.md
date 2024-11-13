@@ -7,20 +7,20 @@ Here you will find all the information about Storage Delight, including how to i
 ### Quick Links
 
 - [Installation](#installation)
-- [Furniture Types](#furniture-types)
-- [Languages](#languages)
-- [Support](#support)
+- [Features](#furniture-types)
+- [Translations](#translations)
+- [Help](#help)
 - [Donations](#donations)
 
 ***
 
 ### Installation
 
-- [Learn how to install Storage Delight](https://github.com/axperty/storagedelight/wiki/Installation)
+- [How to install Storage Delight](https://github.com/axperty/storagedelight/wiki/Installation)
 
 ***
 
-### Furniture Types
+### Features
 
 Discover the various furniture options available in the mod. This section provides detailed descriptions and images with their crafting recipes of the different furniture types:
 
@@ -32,17 +32,13 @@ Discover the various furniture options available in the mod. This section provid
 
 ***
 
-### Languages
-
-This mod is available in the following languages:
-
-- English, Spanish, Chinese (Simplified and Traditional), French, German, Portuguese, Russian, Japanese, Korean, Italian, Dutch, Polish, Swedish, Ukrainian, Norwegian, Esperanto, and Czech.
+### Translations
 
 Some translations are not completely accurate as they go through an automatic translation process, they might contain any kind of mistakes. If you want to make improvements on the language files of this mod, please check [this folder.](https://github.com/axperty/storagedelight/tree/1.21-neoforge/src/main/resources/assets/storagedelight/lang)
 
 ***
 
-### Support
+### Help
 
 If you have any other questions, issues, or suggestions, you can [submit a new issue,](https://github.com/axperty/storagedelight/issues/new) or join the [Discord server.](https://discord.gg/z2E7Q78v8X)
 
