@@ -6,8 +6,8 @@ Here you will find all the information about Storage Delight, including how to i
 
 ### Quick Links
 
-* [Features](https://github.com/axperty/storagedelight/wiki/Features) - Learn about the compressed blocks.
-* [Installation](https://github.com/axperty/storagedelight/wiki/Installation) - How to install Stacked Blocks.
+* [Features](https://github.com/axperty/storagedelight/wiki/Features) - Learn about the new furniture.
+* [Installation](https://github.com/axperty/storagedelight/wiki/Installation) - How to install Storage Delight.
 * [Translations](https://github.com/axperty/storagedelight/wiki/Translations) - Help translate the mod.
 * [Help](https://github.com/axperty/storagedelight/wiki/Help) - Have any questions or need help?
 
