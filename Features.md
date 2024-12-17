@@ -31,7 +31,15 @@ In order to craft a drawer with door, you will need a crafting table and the fol
 
 ## Drawers with Books
 
-[Redacted]
+### Crafting Recipe
+
+In order to craft a drawer with books, you will need a crafting table and the following items:
+
+1. Five wooden slabs of any wood type.
+2. Three trapdoors of any wood type.
+3. One book.
+
+![drawer_with_books](https://github.com/user-attachments/assets/f298b150-9c54-48dc-b329-b7d7996a56f1)
 
 ## Cabinets with Glass Doors
 
