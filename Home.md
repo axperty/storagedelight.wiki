@@ -1,6 +1,8 @@
 ![Storage Delight](https://cdn.modrinth.com/data/LTTvOp5L/images/2b37126dcef53cff8488de1a496c013b90103075.png)
 
-Here you will find all the information about Storage Delight, including how to install this mod, crafting recipes, detailed furniture descriptions, and some interesting facts.
+### Welcome to the official Crate Delight wiki!
+
+This mod introduces new stylish furniture to decorate every single corner of your Minecraft world. Here you will find all the information about Storage Delight, including the features, and a quick installation guide.
 
 ***
 
