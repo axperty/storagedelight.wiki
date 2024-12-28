@@ -2,12 +2,15 @@
 
 To simplify the installation process and manage different modded instances, it's highly recommended to use alternative launchers such as [CurseForge App,](https://www.curseforge.com/download/app) [Modrinth App,](https://modrinth.com/app) or [MultiMC.](https://multimc.org/#Download) These options are completely safe to download and free of any kind of viruses.
 
+Once you opened your desired launcher, you will need to add **Storage Delight** to your Minecraft instance.
+
 ### Manual Installation
 
 This mod can be downloaded exclusively from the CurseForge or Modrinth websites. It's available for Fabric, Forge, and Neoforge:
 
-- **CurseForge**: [Download](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge)
-- **Modrinth**: [Download](https://modrinth.com/mod/storage-delight)
+| **Mod Name**               | **CurseForge**                                                                 | **Modrinth**                                                              |
+|----------------------------|--------------------------------------------------------------------------------|---------------------------------------------------------------------------|
+| **Storage Delight**           | [Download](https://www.curseforge.com/minecraft/mc-mods/storage-delight-forge)    | [Download](https://modrinth.com/mod/storage-delight)                        |
 
 Once you're in any of those mod websites, you have to follow these steps:
 
