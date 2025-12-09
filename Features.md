@@ -78,7 +78,6 @@ In order to craft a single door cabinet, you will need a crafting table and the 
 ![single_door_cabinet](https://github.com/user-attachments/assets/cd225f40-8db7-422f-918f-150d3ea4c447)
 
 ## Cabinets with Countertops
-**Important:** _This feature is not available yet and an update will be released in the coming days._
 
 In order to craft a cabinet with countertop, you will need a crafting table and the following items:
 
